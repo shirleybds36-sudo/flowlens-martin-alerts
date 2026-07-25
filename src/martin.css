@@ -1,0 +1,17 @@
+.alerts{margin-bottom:18px}
+.candidate-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 24px 24px}
+.candidate-grid>button{background:#fbfaf6;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;color:var(--ink)}
+.candidate-grid>button:hover{border-color:#9db6a9}
+.candidate-grid>button>div:first-child{display:flex;justify-content:space-between;align-items:center}
+.candidate-grid>button>strong{display:block;font:600 32px "Space Grotesk";margin:10px 0 6px}
+.candidate-grid dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.candidate-grid dt{color:var(--muted);font-size:10px}
+.candidate-grid dd{margin:2px 0;font-weight:700;font-size:12px}
+.empty{margin:0 24px 24px;padding:25px;text-align:center;color:var(--muted);background:#f4f1e9;border-radius:12px}
+.stage{display:flex;justify-content:space-between;align-items:center;margin:12px 26px}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 24px}
+.levels div{padding:10px;background:#f0eee8;border-radius:9px}
+.levels span{display:block;color:var(--muted);font-size:10px}
+.levels b{font-size:13px}
+@media(max-width:900px){.candidate-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.candidate-grid{grid-template-columns:1fr}.levels{grid-template-columns:1fr 1fr}}
